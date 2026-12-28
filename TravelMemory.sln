@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelMemory", "TravelMemory.csproj", "{33B7536C-7174-4E7C-9D23-89ECD0A3CD19}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		AGENTS.md = AGENTS.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "specs", "specs", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		01-country-visits-and-media.md = 01-country-visits-and-media.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "skills", "skills", "{F116E7D5-4599-423B-AD6E-B3EA1A52514F}"
+	ProjectSection(SolutionItems) = preProject
+		mvc5-neon-conventions.md = mvc5-neon-conventions.md
+		pr-and-specs-workflow.md = pr-and-specs-workflow.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{33B7536C-7174-4E7C-9D23-89ECD0A3CD19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33B7536C-7174-4E7C-9D23-89ECD0A3CD19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33B7536C-7174-4E7C-9D23-89ECD0A3CD19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33B7536C-7174-4E7C-9D23-89ECD0A3CD19}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{02EA681E-C7D8-13C7-8484-4AC65E1B71E8} = {8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}
+		{F116E7D5-4599-423B-AD6E-B3EA1A52514F} = {8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D50578FC-B238-4D47-B7EE-64CD0E6B5BE8}
+	EndGlobalSection
+EndGlobal

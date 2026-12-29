@@ -6,3 +6,4 @@ packages/
 *.suo
 *.userosscache
 *.sln.docstates
+Web.Secrets.config

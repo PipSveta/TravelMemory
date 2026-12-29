@@ -13,13 +13,13 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "specs", "specs", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 	ProjectSection(SolutionItems) = preProject
-		01-country-visits-and-media.md = 01-country-visits-and-media.md
+		specs\01-country-visits-and-media.md = specs\01-country-visits-and-media.md
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "skills", "skills", "{F116E7D5-4599-423B-AD6E-B3EA1A52514F}"
 	ProjectSection(SolutionItems) = preProject
-		mvc5-neon-conventions.md = mvc5-neon-conventions.md
-		pr-and-specs-workflow.md = pr-and-specs-workflow.md
+		skills\mvc5-neon-conventions.md = skills\mvc5-neon-conventions.md
+		skills\pr-and-specs-workflow.md = skills\pr-and-specs-workflow.md
 	EndProjectSection
 EndProject
 Global
